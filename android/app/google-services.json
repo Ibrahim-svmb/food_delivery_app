@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "583167288203",
+    "project_id": "fooddeliveryapp-babf4",
+    "storage_bucket": "fooddeliveryapp-babf4.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583167288203:android:1872e4319ec7445036458e",
+        "android_client_info": {
+          "package_name": "food.delivery.food_delivery_app_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASgH5szBs4gQP2wSILqF_-FkgSWZOekns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
