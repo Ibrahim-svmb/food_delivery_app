@@ -29,13 +29,13 @@ if (flutterVersionName == null) {
 android {
     namespace = "food.delivery.food_delivery_app_1"
 //    compileSdk = flutter.compileSdkVersion
-    compileSdkVersion = 34
+    compileSdkVersion = 35
     buildToolsVersion = "23.0.1"
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_1_8
-        targetCompatibility = JavaVersion.VERSION_1_8
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
     }
 
     defaultConfig {
@@ -47,8 +47,8 @@ android {
 //        minSdk = flutter.minSdkVersion
 //        targetSdk = flutter.targetSdkVersion
 
-        minSdkVersion 23
-        targetSdkVersion 34
+        minSdkVersion flutter.minSdkVersion
+        targetSdkVersion 35
         versionCode = flutterVersionCode.toInteger()
         versionName = flutterVersionName
     }
